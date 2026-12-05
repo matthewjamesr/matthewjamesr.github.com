@@ -12,6 +12,14 @@
 <itunes:category text="News"/>
 <itunes:explicit>no</itunes:explicit>
 <item>
+<title>US–Iran Briefing — Morning Edition, December 5</title>
+<description>Morning Edition, December 5. Interactive map, full briefing, and PDF: https://www.agilefactornews.com/briefing/morning-2026-12-05/</description>
+<pubDate>Sat, 05 Dec 2026 07:00:00 -0600</pubDate>
+<enclosure url="https://matthewreichardt.com/agilefactor/episodes/usiran-briefing-morning-edition-2026-12-05.mp3" length="3404165" type="audio/mpeg"/>
+<guid isPermaLink="false">urn:agilefactor:usiran-briefing-morning-edition-2026-12-05</guid>
+<itunes:duration>5:31</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>US–Iran Briefing — Evening Edition, December 4</title>
 <description>Evening Edition, December 4. Interactive map, full briefing, and PDF: https://www.agilefactornews.com/briefing/evening-2026-12-04/</description>
 <pubDate>Fri, 04 Dec 2026 20:00:00 -0500</pubDate>
