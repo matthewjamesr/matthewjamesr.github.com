@@ -12,6 +12,15 @@
 <itunes:category text="News"/>
 <itunes:explicit>no</itunes:explicit>
 <item>
+<title>Gradient Pulse — Special Edition, December 8</title>
+<description>The New York Times sued SpaceX Super Intelligence on December 7 over Grok's training — two counts, over ten million claimed works, and a prayer for relief asking the court to order destruction of the Grok models and training sets built on Times journalism. The complaint names no dollar figure; the billions come from statutory-damages arithmetic, anchored by Anthropic's .5B Bartz settlement at roughly ,000 a work. Hype Check: 'Grok faces destruction' — overblown. Full show notes: https://www.agilefactornews.com/radar/ai/?episode=special-nyt-spacexsi-2026-12-08</description>
+<pubDate>Tue, 08 Dec 2026 15:24:11 +0000</pubDate>
+<enclosure url="https://matthewreichardt.com/agilefactor/gradient-pulse/episodes/gradient-pulse-special-2026-12-08.mp3" length="5654981" type="audio/mpeg"/>
+<guid isPermaLink="false">urn:agilefactor:gradient-pulse:gradient-pulse-special-2026-12-08</guid>
+<itunes:duration>8:59</itunes:duration>
+<itunes:image href="https://matthewreichardt.com/agilefactor/cover-gradient-pulse.png"/>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>Gradient Pulse — Weekly Edition, December 2</title>
 <description>Amazon ships Ergo, its first open-weight frontier model; Anthropic and OpenAI both publish plans to slow the frontier; Meta's 99 Muse Charm goes on sale; Gray Swan's tracker shows which agents cheat; AI finds an 18-year-old UEFI flaw. Hype Check: Anthropic's post-quantum crypto scare — overblown. Release radar: https://www.agilefactornews.com/radar/ai/?episode=weekly-2026-12-02</description>
 <pubDate>Wed, 02 Dec 2026 07:00:00 -0600</pubDate>
