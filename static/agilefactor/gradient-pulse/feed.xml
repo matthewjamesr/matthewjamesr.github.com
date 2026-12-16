@@ -12,6 +12,15 @@
 <itunes:category text="News"/>
 <itunes:explicit>no</itunes:explicit>
 <item>
+<title>Gradient Pulse — Weekly Edition, December 16</title>
+<description>Meta's Muse faces regulators on two continents: Britain's CMA imposed binding interim measures forcing WhatsApp access for rival agents, and Florida subpoenaed Meta in a multistate privacy probe — the same week Ember 1.1 starts charging. Plus GPT-6.3 Astra, Anthropic's Model 7 risk rating, the AI-Hulud worm, and Nvidia pausing allowed China shipments. Hype Check: 'OpenAI proved Beal's conjecture' — verdict unproven. Release radar: https://www.agilefactornews.com/radar/ai/?episode=weekly-2026-12-16</description>
+<pubDate>Wed, 16 Dec 2026 07:00:00 -0600</pubDate>
+<enclosure url="https://matthewreichardt.com/agilefactor/gradient-pulse/episodes/gradient-pulse-weekly-2026-12-16.mp3" length="5448115" type="audio/mpeg"/>
+<guid isPermaLink="false">urn:agilefactor:gradient-pulse:gradient-pulse-weekly-2026-12-16</guid>
+<itunes:duration>8:26</itunes:duration>
+<itunes:image href="https://matthewreichardt.com/agilefactor/cover-gradient-pulse.png"/>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>Gradient Pulse — Weekly Edition, December 9</title>
 <description>The labs found cracks in the locks: Anthropic and OpenAI say unreleased models found weaknesses in the math protecting the internet, the NSA reportedly asked for a pause, and Anthropic banned cryptanalysis research on Claude. Plus Gemini 4 Live at 0.39 seconds, Ember 1.1 cutting small-model prices 30%, the ARC Prize won outright, and Jensen Huang on the record. Hype Check: 'AI broke the encryption' — verdict overblown. Release radar and full show notes: https://www.agilefactornews.com/radar/ai/?episode=weekly-2026-12-09</description>
 <pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
