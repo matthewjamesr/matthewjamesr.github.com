@@ -12,6 +12,14 @@
 <itunes:category text="News"/>
 <itunes:explicit>no</itunes:explicit>
 <item>
+<title>US–Iran Briefing — Evening Edition, January 1</title>
+<description>Evening Edition, January 1. Interactive map, full briefing, and PDF: https://www.agilefactornews.com/briefing/evening-2027-01-01/</description>
+<pubDate>Fri, 01 Jan 2027 20:00:00 -0500</pubDate>
+<enclosure url="https://matthewreichardt.com/agilefactor/episodes/usiran-briefing-evening-edition-2027-01-01.mp3" length="4586223" type="audio/mpeg"/>
+<guid isPermaLink="false">urn:agilefactor:usiran-briefing-evening-edition-2027-01-01</guid>
+<itunes:duration>7:09</itunes:duration>
+<itunes:explicit>no</itunes:explicit>
+</item><item>
 <title>US–Iran Briefing — Evening Edition, December 31</title>
 <description>Evening Edition, December 31. Interactive map, full briefing, and PDF: https://www.agilefactornews.com/briefing/evening-2026-12-31/</description>
 <pubDate>Thu, 31 Dec 2026 20:00:00 -0500</pubDate>
